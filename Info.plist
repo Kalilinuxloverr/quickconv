@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleExecutable</key>
+	<string>QuickConv</string>
+	<key>CFBundleIdentifier</key>
+	<string>local.quickconv.QuickConv</string>
+	<key>CFBundleName</key>
+	<string>QuickConv</string>
+	<key>CFBundleDisplayName</key>
+	<string>QuickConv</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>1.1.0</string>
+	<key>CFBundleVersion</key>
+	<string>3</string>
+	<key>CFBundleIconFile</key>
+	<string>AppIcon</string>
+	<key>LSApplicationCategoryType</key>
+	<string>public.app-category.utilities</string>
+	<key>LSMinimumSystemVersion</key>
+	<string>14.0</string>
+	<key>LSUIElement</key>
+	<true/>
+	<key>NSDesktopFolderUsageDescription</key>
+	<string>QuickConv wandelt Dateien vom Schreibtisch um und legt das Ergebnis daneben.</string>
+	<key>NSDocumentsFolderUsageDescription</key>
+	<string>QuickConv wandelt Dateien im Ordner „Dokumente“ um und legt das Ergebnis daneben.</string>
+	<key>NSDownloadsFolderUsageDescription</key>
+	<string>QuickConv wandelt Dateien im Ordner „Downloads“ um und legt das Ergebnis daneben.</string>
+	<key>NSRemovableVolumesUsageDescription</key>
+	<string>QuickConv wandelt Dateien auf USB-Sticks und externen Festplatten um.</string>
+	<key>NSNetworkVolumesUsageDescription</key>
+	<string>QuickConv wandelt Dateien auf Netzlaufwerken um.</string>
+	<key>NSFileProviderDomainUsageDescription</key>
+	<string>QuickConv wandelt Dateien aus iCloud Drive und anderen Cloud-Ordnern um.</string>
+	<key>NSPrincipalClass</key>
+	<string>NSApplication</string>
+</dict>
+</plist>
